@@ -1,0 +1,10 @@
+103,Inventario de Ansiedad de Beck (BAI),ANSIEDAD,CUESTIONARIO,IDENTIFICAR,Aaron T. Beck,true,true,Beck et al. 1988
+104,Escala de Estres Percibido (PSS),ESTRES,ESCALA,IDENTIFICAR,Sheldon Cohen,true,true,Psychology Press 1983
+105,Cuestionario de Estres Laboral,ESTRES,CUESTIONARIO,IDENTIFICAR,Karasek R.,true,false,Journal of Health 1979
+106,Test de Ansiedad Estado-Rasgo (STAI),ANSIEDAD,TEST,IDENTIFICAR,Spielberger C.D.,true,true,Consulting Psychologists 1983
+107,Escala de Resiliencia y Estres,AMBAS,ESCALA,TRATAR,Connor-Davidson,false,true,Depression and Anxiety 2003
+108,Inventario de Burnout de Maslach,ESTRES,CUESTIONARIO,IDENTIFICAR,Maslach C.,true,true,Consulting Psychologists 1981
+109,Escala de Ansiedad de Zung,ANSIEDAD,ESCALA,TRATAR,Zung W.W.K.,true,true,Archives of General Psychiatry 1971
+110,Protocolo de Intervencion Mixta,AMBAS,TEST,TRATAR,Lopez & Garcia,false,false,Manual de Clinica 2022
+111,Escala de Estres Postraumatico,ESTRES,ESCALA,IDENTIFICAR,Weathers F.,true,true,National Center for PTSD 1993
+112,Cuestionario de Ansiedad Social,ANSIEDAD,CUESTIONARIO,IDENTIFICAR,Caballo V.,true,true,Psicologia Conductual 2012
